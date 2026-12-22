@@ -1,0 +1,17 @@
+ingredient,species,common_name,ncbi_taxon_id,form,status,nitrogen_factor,protein_pct,commodity_factor,moisture_pct,ash_pct
+DG-0001,Cannabis sativa,Hemp,3483,flour,complete,5.3,25.93,5.3,,
+DG-0002,Cucurbita spp.,Pumpkin,3660,flour,complete,5.51,46.35,5.5,,
+DG-0003,Helianthus annuus,Sunflower,4232,flour,complete,5.3,34.3,5.3,,
+DG-0004,Pisum sativum,Pea,3888,flour,complete,5.36,18.61,5.36,,
+DG-0005,Glycine max,Soybean,3847,flour,complete,5.64,44.25,5.5,,
+DG-0006,Pisum sativum,Pea,3888,concentrate,complete,5.44,44.55,5.36,,
+DG-0007,Vicia faba,Faba Bean,3906,flour,complete,5.49,28.02,5.5,,
+DG-0008,Sesamum indicum,Sesame,4182,flour,incomplete,5.42,32.6,5.4,,
+DG-0009,Vicia faba,Faba Bean,3906,flour,incomplete,5.4,26.15,5.5,,
+DG-0010,Vicia faba,Faba Bean,3906,concentrate,incomplete,5.38,57.54,5.5,,
+DG-0011,Pisum sativum,Pea,3888,isolate,complete,5.38,67.3,5.36,5.33,5.19
+DG-0012,Glycine max,Soybean,3847,isolate,incomplete,5.65,80.2,5.5,6.11,3.95
+DG-0013,Glycine max,Soybean,3847,isolate,incomplete,5.48,77.3,5.5,5.97,4.82
+DG-0014,Glycine max,Soybean,3847,isolate,incomplete,6.2,85.0,5.5,6.7,4.89
+DG-0015,Vicia faba,Faba Bean,3906,isolate,incomplete,5.5,74.25,5.5,7.46,5.62
+DG-0016,Lupinus spp.,Lupin,3869,isolate,complete,6.25,78.8,5.46,5.38,8.86

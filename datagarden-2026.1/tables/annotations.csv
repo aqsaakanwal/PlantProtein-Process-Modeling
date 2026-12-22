@@ -1,0 +1,20 @@
+ingredient,sample,assay,part,status,reason
+DG-0009,DG-0009-IPI,EC,,not measured,"Not measured: this ingredient was extracted in April 2026, before the emulsion method was settled."
+DG-0009,DG-0009-MPI,EC,,not measured,"Not measured: this ingredient was extracted in April 2026, before the emulsion method was settled."
+DG-0009,DG-0009-MEM,EC,,not measured,"Not measured: this ingredient was extracted in April 2026, before the emulsion method was settled."
+DG-0009,DG-0009-IPI,MASH,ash,not measured,"Ash not reported: the sample did not ash completely, and it was not re-measured."
+DG-0010,DG-0010-MPI,EC,,not measured,"Not measured, and the material cannot be re-run at present."
+DG-0010,DG-0010-MEM,EC,,not measured,"Not measured, and the material cannot be re-run at present."
+DG-0010,DG-0010-MEM,MASH,,not measured,"Not measured, and the material cannot be re-run at present."
+DG-0008,DG-0008-MEM,MASH,,not measured,Not measured: the membrane extract spoiled (went rancid) and was discarded before moisture and ash were measured.
+DG-0010,DG-0010-IPI,MASH,ash,not measured,"Ash not reported: the sample did not ash completely while the furnace procedure was being established, and it was not re-measured."
+DG-0005,DG-0005-MPI,GEL,,no result,"No gel formed: the dispersions were heated at about 80 °C, short of the method's 90 °C, and did not set, so there was nothing to measure."
+DG-0011,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0012,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0013,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0014,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0015,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0016,,MASH,moisture,not measured,Powder as supplied; moisture is not reported for a hydrated isolate. Protein and ash describe the composition.
+DG-0016,DG-0016-HYD,GEL,,no result,"No gel formed: the hydrated lupin isolate stayed a pourable, deep yellow liquid after the 90 °C water bath, with a few very soft gel fragments floating in it, so no texture measurement was taken."
+DG-0013,DG-0013-HYD,GEL,,no result,"No gel formed: the hydrated soy isolate (dispersion type) stayed a pourable, silvery white liquid after the 90 °C water bath, with a slimy white rim, so no texture measurement was taken."
+DG-0010,DG-0010-IPI,GEL,,no result,"No gel formed: the dispersion did not set after the 90 °C water bath, and the texture analyzer registered only its trigger force, so there was nothing to measure."

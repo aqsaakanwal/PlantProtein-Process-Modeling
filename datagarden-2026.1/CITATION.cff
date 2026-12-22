@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Data Garden plant protein dataset"
+version: "2026.1"
+doi: "10.5281/zenodo.23548545"
+type: dataset
+authors:
+  - family-names: "Jones"
+    given-names: "Vivian P."
+    orcid: "https://orcid.org/0009-0007-9534-8163"
+  - family-names: "Moore"
+    given-names: "Iris V."
+    orcid: "https://orcid.org/0009-0001-8786-5546"
+  - family-names: "Westcott"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0000-0002-1828-2582"
+license: CC-BY-4.0
+url: "https://datagarden.sustainableprotein.org"

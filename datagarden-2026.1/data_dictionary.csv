@@ -1,0 +1,208 @@
+table,column,type,description
+ingredients,ingredient,string,"Public ingredient code, stable across releases (DG-0001)."
+ingredients,species,string,Latin name of the crop (genus with 'spp.' when only the genus is known).
+ingredients,common_name,string,Common name of the crop.
+ingredients,ncbi_taxon_id,integer,"NCBI Taxonomy identifier of the species (or genus), for matching other datasets."
+ingredients,form,string,"Form as supplied: flour, concentrate or isolate."
+ingredients,status,string,"complete, or incomplete when some measurements were not made (see annotations)."
+ingredients,nitrogen_factor,number,"Nitrogen-to-protein factor behind protein_pct: the factor the lab worked from when this material's dispersions were made up (protein_pct / its combustion nitrogen), which can differ from commodity_factor when the commodity's factor was decided later."
+ingredients,protein_pct,number,"Protein content of the material as supplied, % w/w, as the lab used it to weigh out every 10 % and 1 % protein dispersion (combustion nitrogen x nitrogen_factor)."
+ingredients,commodity_factor,number,"Nitrogen-to-protein factor the Data Garden now applies to this crop (one per commodity); new work uses it, published protein values keep the factor they were computed with."
+ingredients,moisture_pct,number,"Moisture of the material as supplied, % w/w (mass lost at 105 °C), from its own ash run where one exists, else as recorded on receipt."
+ingredients,ash_pct,number,"Ash of the material as supplied, % w/w as is (550 °C), from its own ash run where one exists, else as recorded on receipt."
+samples,sample,string,Public sample code: ingredient code plus route (DG-0001-IPI).
+samples,ingredient,string,Public ingredient code.
+samples,route,string,"IPI isoelectric precipitation, MPI micellar isolation, MEM membrane concentration, HYD hydrated as supplied."
+values,value_id,string,Stable id of this value within the release.
+values,ingredient,string,Public ingredient code.
+values,sample,string,Public sample code.
+values,assay,string,"Assay (methods compendium section): LECO, MASH, DSC, GEL, EC, ES, FOAM, SOL, DLS."
+values,metric,string,Quantity measured; see metrics.csv.
+values,replicate,integer,Technical replicate number within sample and metric.
+values,ph,number,pH of the measurement where the metric is a pH series (solubility); else empty.
+values,condition,string,"The condition the value was measured under when the method has more than one, or when the measurement departed from it: DLS values name their dilution and medium (0.1 M phosphate buffer pH 7 or water, 0.1 or 0.05 % protein); a gel set in phosphate buffer rather than water says so; a hydrated sample's nitrogen, protein, moisture and ash are measured on its powder ('powder as supplied'). Empty for a method with one condition, as published. Summaries are per condition."
+values,value,number,The measured value.
+values,unit,string,Unit of value.
+values,source,string,instrument (parsed from the instrument file) or notebook (entered or calculated in the lab notebook).
+values,measured_on,date,Date the value was captured.
+values,method_version,string,Version of the lab method that produced the value (see methods.csv); 'earlier (see caveat)' for a value measured under an earlier procedure.
+summary,ingredient,string,Public ingredient code.
+summary,sample,string,Public sample code.
+summary,assay,string,Assay.
+summary,metric,string,Quantity; see metrics.csv.
+summary,ph,number,pH for pH-series metrics; else empty.
+summary,condition,string,Condition of the values summarized (see values.condition); empty for the method as published.
+summary,n,integer,Number of replicate values.
+summary,mean,number,Mean of the replicate values in values.csv (derived metrics: the computed value).
+summary,sd,number,Sample standard deviation; empty when n < 2.
+summary,median,number,Median.
+summary,min,number,Minimum.
+summary,max,number,Maximum.
+summary,unit,string,Unit.
+yields,ingredient,string,Public ingredient code.
+yields,sample,string,Public sample code.
+yields,available_harmonized_pct,number,"Protein recovered in the extract as a share of the input protein (protein in the flour used), %."
+yields,available_harmonized_sd,number,"Its standard deviation from the nitrogen replicates, %."
+yields,total_pct,number,"Recovered protein as a share of the total input material (flour mass), %."
+yields,solubilized_pct,number,"Protein in the sieved extract after the first spin as a share of the input protein, %."
+yields,lost_in_spin_pct,number,"Protein left in the first-spin pellet, %."
+yields,lost_in_collection_pct,number,"Protein dissolved but not recovered, %."
+yields,extract_factor,number,Nitrogen factor applied to the extract.
+yields,flour_factor,number,Nitrogen factor applied to the starting material.
+conditions,ingredient,string,Public ingredient code.
+conditions,sample,string,Public sample code.
+conditions,assay,string,"Assay, or EXT for the extraction and HYD for hydration."
+conditions,setting,string,"Method setting as recorded in the lab notebook (e.g. oil_content, target_ph)."
+conditions,value,number,The setting's value (the most common one when the notebook rows differ).
+conditions,unit,string,Unit as the notebook template declares it; empty for pH and ratios.
+conditions,all_values,string,"Every distinct value recorded, when the rows differ; else empty."
+caveats,ingredient,string,Public ingredient code.
+caveats,sample,string,Public sample code.
+caveats,assay,string,Assay.
+caveats,metric,string,Quantity the caveat applies to.
+caveats,condition,string,"The values the caveat applies to: empty for the rows measured under the published method, otherwise the condition of the rows it covers (see values.condition). Join caveats to values on sample, metric and condition."
+caveats,caveat_kind,string,"earlier_method, method_development, protocol_deviation, weak_signal or other."
+caveats,text,string,"What differed, in plain language."
+annotations,ingredient,string,Public ingredient code.
+annotations,sample,string,Public sample code; empty for the starting material.
+annotations,assay,string,Assay not measured.
+annotations,part,string,Part of the assay when only some of it is missing (e.g. ash).
+annotations,status,string,"not measured (never run, by decision) or no result (tried, nothing to measure)."
+annotations,reason,string,Why.
+methods,assay,string,Assay.
+methods,template,string,Lab notebook template code.
+methods,method,string,Method name.
+methods,version,string,Template version in force for the values.
+methods,published_on,date,When that version was published.
+curves,run,string,"Public run label: sample code, a slash, the assay with its variant, and the lab's run number (DG-0001-IPI/DLS_A-3)."
+curves,sample,string,Public sample code.
+curves,ingredient,string,Public ingredient code.
+curves,assay,string,Assay the run belongs to.
+curves,replicate,integer,The replicate number this run carries in `values` for the assay's main metric.
+curves,condition,string,"The run's variant in words (dispersion medium and concentration for DLS; stand or static for Turbiscan), empty for the standard method."
+curves,measured_on,date,Date the run started.
+curves,kinds,string,"Which curve tables hold this run's series, separated by semicolons."
+curves,sample_mass_mg,number,"DSC only: mass in the pan, mg."
+curves,integration_low_c,number,"DSC only: lower integration limit of the main transition, °C."
+curves,integration_high_c,number,"DSC only: upper integration limit of the main transition, °C."
+curves_turbiscan_scans,run,string,Public run label.
+curves_turbiscan_scans,scan,integer,"Scan index, from zero."
+curves_turbiscan_scans,t_min,number,"Time since the first scan, minutes."
+curves_turbiscan_scans,height_mm,number,"Height in the vial, mm."
+curves_turbiscan_scans,backscatter_pct,number,"Backscattered light, %."
+curves_turbiscan_profiles,run,string,Public run label.
+curves_turbiscan_profiles,height_mm,number,"Height in the vial, mm."
+curves_turbiscan_profiles,first_scan_transmission_pct,number,"Transmitted light on the first scan, %."
+curves_turbiscan_profiles,last_scan_transmission_pct,number,"Transmitted light on the last scan, %."
+curves_turbiscan_kinetics,run,string,Public run label.
+curves_turbiscan_kinetics,scan,integer,"Scan index, from zero."
+curves_turbiscan_kinetics,t_min,number,"Time since the first scan, minutes."
+curves_turbiscan_kinetics,tsi_global,number,"Turbiscan stability index, cumulative, whole column."
+curves_turbiscan_kinetics,tsi_bottom,number,"Turbiscan stability index, cumulative, bottom zone."
+curves_turbiscan_kinetics,tsi_middle,number,"Turbiscan stability index, cumulative, middle zone."
+curves_turbiscan_kinetics,tsi_top,number,"Turbiscan stability index, cumulative, top zone."
+curves_turbiscan_kinetics,mean_bs_bottom_pct,number,"Mean backscatter in the bottom zone, %."
+curves_turbiscan_kinetics,mean_bs_middle_pct,number,"Mean backscatter in the middle zone, %."
+curves_turbiscan_kinetics,mean_bs_top_pct,number,"Mean backscatter in the top zone, %."
+curves_texture,run,string,Public run label.
+curves_texture,time_s,number,"Time, s."
+curves_texture,force_g,number,"Force, g."
+curves_dsc,run,string,Public run label.
+curves_dsc,temperature_c,number,"Sample temperature, °C."
+curves_dsc,heat_flow_w_per_g,number,"Heat flow per gram of sample in the pan, W/g; endothermic down."
+curves_dls,run,string,Public run label.
+curves_dls,diameter_nm,number,"Hydrodynamic diameter, nm."
+curves_dls,intensity_pct,number,"Share of scattered intensity at that diameter, % (sums to 100 over the run)."
+gels,gel,string,Public gel code: ingredient code plus GEL and a number.
+gels,ingredient,string,Public ingredient code.
+gels,lanes,integer,Number of lanes on the gel.
+gels,ladder_kda,string,"Ladder band sizes assigned, kDa, separated by semicolons."
+gels,ladder_fit_error_pct,number,"Leave-one-out median error of the ladder's size calibration, %."
+gels,ladder_trusted,string,Whether the size calibration passed the lab's checks.
+gels,image,string,"Path of the gel image in images/gels, cropped to the lanes in use, metadata stripped."
+gels,image_x0,integer,Pixel column of the stored image at the crop's left edge.
+gels,image_y0,integer,Pixel row of the stored image at the crop's top edge.
+gels,detection,string,"Detection chemistry (stain-free, Coomassie, silver)."
+gels,analysis_version,string,Version of the lane and band analysis.
+gel_lanes,gel,string,Public gel code.
+gel_lanes,lane,integer,"Lane number, left to right."
+gel_lanes,role,string,"ladder, sample, empty, withheld (a sample not in this release) or unknown."
+gel_lanes,sample,string,Public sample code; a solubilized fraction before precipitation carries the extract's code plus -SOL.
+gel_lanes,fraction,string,extract or solubilized.
+gel_lanes,condition,string,"NR non-reducing, R reducing."
+gel_lanes,lane_density,number,"Integrated intensity of the lane's bands inside the calibrated window, arbitrary units."
+gel_lanes,saturated,string,Whether any band's intensity is unreliable because the lane saturated.
+gel_lanes,x_top,number,"Lane axis, top, pixel column in the shipped image."
+gel_lanes,y_top,number,"Lane axis, top, pixel row in the shipped image."
+gel_lanes,x_bottom,number,"Lane axis, bottom, pixel column in the shipped image."
+gel_lanes,y_bottom,number,"Lane axis, bottom, pixel row in the shipped image."
+gel_lanes,share_above_75_kda_pct,number,"Share of lane intensity at or above 75 kDa, %."
+gel_lanes,share_50_to_75_kda_pct,number,"Share of lane intensity from 50 to 75 kDa, %."
+gel_lanes,share_35_to_50_kda_pct,number,"Share of lane intensity from 35 to 50 kDa, %."
+gel_lanes,share_20_to_35_kda_pct,number,"Share of lane intensity from 20 to 35 kDa, %."
+gel_lanes,share_13_to_20_kda_pct,number,"Share of lane intensity from 13 to 20 kDa, %."
+gel_lanes,share_below_13_kda_pct,number,"Share of lane intensity below 13 kDa, %."
+gel_bands,gel,string,Public gel code.
+gel_bands,lane,integer,Lane number.
+gel_bands,band,integer,"Band number within the lane, top to bottom."
+gel_bands,kda,number,"Apparent molecular weight from the ladder calibration, kDa."
+gel_bands,rf,number,"Relative mobility along the lane, 0 at the well."
+gel_bands,relative_abundance_pct,number,"Band volume as a share of the lane's total, %."
+gel_bands,integrated_intensity,number,"Band volume, arbitrary units."
+gel_bands,intensity_class,string,"strong, medium, weak or faint."
+gel_bands,mw_confidence,string,Confidence in the size estimate.
+gel_bands,in_window,string,"Whether the band lies inside the calibrated window and counts toward lane shares, pairing and identity. A low-tier band is stored with in_window false."
+gel_bands,detection_tier,string,"Confidence of the learned band detector, trained on curator marks: high (right about seven times in eight), medium (about two in three) or low (about one in three; a minor band, present on the gel but not counted). Empty for bands outside the calibrated window."
+gel_bands,protein,string,"Storage protein assigned to the band, when the match was confident; otherwise empty."
+gel_bands,protein_class,string,"Class of that protein (11S globulin, 7S globulin, 2S albumin, oleosin, ...)."
+gel_bands,uniprot,string,UniProt accession of the assigned protein.
+gel_bands,identity_confidence,string,high or medium; lower matches are not reported.
+photos,photo,string,"Public photo id: sample code, a slash, photo and a number."
+photos,sample,string,Public sample code.
+photos,ingredient,string,Public ingredient code.
+photos,assay,string,"Assay the photo documents (EXTRACTION for the extraction itself; REFERENCE for a color calibration card, with no sample)."
+photos,stage,string,"The stage tag the lab gave the photo (Final Extract, Solubility, Ash, ...)."
+photos,position,string,"before, during or after that stage."
+photos,caption,string,"What the picture shows, in the lab's words for that stage."
+photos,method,string,The method the stage belongs to.
+photos,taken,date,Date the photo was added to the notebook.
+photos,file,string,"Path of the JPEG under images/photos; orientation applied, all other metadata removed. A photo with two stages has two rows and one file."
+photos,width_px,integer,Image width.
+photos,height_px,integer,Image height.
+photos,sha256,string,SHA-256 of the file.
+color_reference,photo,string,The reference photo (in `photos`) showing this card.
+color_reference,row,integer,"Patch row on the card, from the top."
+color_reference,col,integer,"Patch column on the card, from the left."
+color_reference,patch,string,"What the patch is (white, mid gray, red, ...)."
+color_reference,L,number,CIE L* as read by the colorimeter.
+color_reference,a,number,CIE a* as read.
+color_reference,b,number,CIE b* as read.
+color_reference,nominal_L,number,L* the patch should read where physics gives one: 48.9 for an 18 percent gray; empty otherwise.
+color_reference,nominal_a,number,0 for a neutral patch; empty for a color patch.
+color_reference,nominal_b,number,0 for a neutral patch; empty for a color patch.
+color_reference,delta_L,number,"Read minus nominal L*, where a nominal exists."
+color_reference,delta_a,number,Read minus nominal a* for the neutral patches: the card's or the instrument's drift.
+color_reference,delta_b,number,Read minus nominal b* for the neutral patches.
+color_reference,instrument,string,The colorimeter the values were read with.
+color_reference,measured_on,date,Date of the reading.
+color_reference,card,string,The card.
+color_reference,note,string,The lab's note on the reading.
+photo_corrections,file,string,"The photograph as taken, under images/photos (as in `photos`)."
+photo_corrections,corrected_file,string,"Its color-corrected copy under images/photos_corrected, for viewing."
+photo_corrections,bench,string,white or black: the surface the photograph was taken on.
+photo_corrections,anchor,string,"The neutral the correction holds to one common white: the bench itself on the white bench, the white label card on the black one."
+photo_corrections,tapes_de_before,number,"Mean color difference (CIE76 ΔE on the sRGB renderings) between the photograph's four tapes and the same tapes in the key photo, as taken."
+photo_corrections,tapes_de_after,number,The same after correction.
+photo_corrections,tapes_de_after_max,number,The largest of the four tapes' differences after correction.
+photo_corrections,matrix,string,"The 3 x 3 correction on linear light (row by row, nine numbers), linear along the camera tone curve fitted to the card's grays."
+photo_corrections,confident,boolean,"Whether the corrected tapes come within 10 ΔE of the key photo; if not, show the photograph as taken."
+raw_files,file,string,Path inside the release: the zip under raw/ and the member name; empty when withheld.
+raw_files,instrument_format,string,Instrument software and native format.
+raw_files,assay,string,Assay.
+raw_files,ingredients,string,"Public ingredient codes the file covers, separated by semicolons."
+raw_files,samples,string,"Public sample codes the file covers, separated by semicolons."
+raw_files,runs,string,"Public run labels the file covers, separated by semicolons."
+raw_files,bytes,integer,Size of the shipped file.
+raw_files,sha256,string,SHA-256 of the shipped file.
+raw_files,status,string,shipped or withheld.
+raw_files,reason,string,"Why a file is withheld (it embeds identifiers, or also holds unreleased runs), or a note on a shipped one."

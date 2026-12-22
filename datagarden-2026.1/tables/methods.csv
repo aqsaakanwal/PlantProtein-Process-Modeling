@@ -1,0 +1,10 @@
+assay,template,method,version,published_on
+DLS,DLS,DLS - Particle Size,5.0,2026-06-16
+DSC,DSC,DSC - Differential Scanning Calorimetry,5.0,2026-06-16
+EC,EC,Emulsion Capacity (Centrifugation),5.1,2026-06-16
+ES,ES,Emulsion Kinetics (Turbiscan),5.0,2026-06-16
+FOAM,FOAM,Foaming Capacity,5.0,2026-06-16
+GEL,GEL,Gel Strength,5.0,2026-06-16
+LECO,LECO,LECO - Protein Content,3.0,2026-06-16
+MASH,MASH,Moisture/Ash Content,1.0,2026-06-16
+SOL,SOL,Solubility (Bradford),5.0,2026-06-16

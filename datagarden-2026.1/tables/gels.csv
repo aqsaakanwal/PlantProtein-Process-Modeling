@@ -1,0 +1,21 @@
+gel,ingredient,lanes,ladder_kda,ladder_fit_error_pct,ladder_trusted,image,image_x0,image_y0,detection,analysis_version
+DG-0001-GEL1,DG-0001,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,5.45,True,images/gels/DG-0001-GEL1.png,319,74,stain_free,gel_pipeline_v1
+DG-0002-GEL1,DG-0002,13,250.0; 150.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,2.79,True,images/gels/DG-0002-GEL1.png,303,36,stain_free,gel_pipeline_v1
+DG-0002-GEL2,DG-0002,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,2.97,True,images/gels/DG-0002-GEL2.png,358,115,stain_free,gel_pipeline_v1
+DG-0003-GEL1,DG-0003,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,5.62,True,images/gels/DG-0003-GEL1.png,333,163,stain_free,gel_pipeline_v1
+DG-0003-GEL2,DG-0003,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,2.89,True,images/gels/DG-0003-GEL2.png,296,135,stain_free,gel_pipeline_v1
+DG-0004-GEL1,DG-0004,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,3.79,True,images/gels/DG-0004-GEL1.png,240,125,stain_free,gel_pipeline_v1
+DG-0004-GEL2,DG-0004,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,3.98,True,images/gels/DG-0004-GEL2.png,421,123,stain_free,gel_pipeline_v1
+DG-0005-GEL1,DG-0005,11,100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,2.56,True,images/gels/DG-0005-GEL1.png,388,209,stain_free,gel_pipeline_v1
+DG-0005-GEL2,DG-0005,11,250.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,7.7,True,images/gels/DG-0005-GEL2.png,381,104,stain_free,gel_pipeline_v1
+DG-0006-GEL1,DG-0006,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,6.62,True,images/gels/DG-0006-GEL1.png,194,246,stain_free,gel_pipeline_v1
+DG-0007-GEL1,DG-0007,11,100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,4.2,True,images/gels/DG-0007-GEL1.png,350,196,stain_free,gel_pipeline_v1
+DG-0008-GEL1,DG-0008,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,5.77,True,images/gels/DG-0008-GEL1.png,302,75,stain_free,gel_pipeline_v1
+DG-0009-GEL1,DG-0009,12,150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,2.8,True,images/gels/DG-0009-GEL1.png,396,67,stain_free,gel_pipeline_v1
+DG-0010-GEL1,DG-0010,11,150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,5.22,True,images/gels/DG-0010-GEL1.png,242,114,stain_free,gel_pipeline_v1
+DG-0011-GEL1,DG-0011,11,150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,4.58,True,images/gels/DG-0011-GEL1.png,291,50,stain_free,gel_pipeline_v1
+DG-0012-GEL1,DG-0012,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,6.39,True,images/gels/DG-0012-GEL1.png,333,55,stain_free,gel_pipeline_v1
+DG-0013-GEL1,DG-0013,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,6.39,True,images/gels/DG-0013-GEL1.png,333,55,stain_free,gel_pipeline_v1
+DG-0014-GEL1,DG-0014,11,250.0; 150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,6.39,True,images/gels/DG-0014-GEL1.png,333,55,stain_free,gel_pipeline_v1
+DG-0015-GEL1,DG-0015,11,150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,4.58,True,images/gels/DG-0015-GEL1.png,291,50,stain_free,gel_pipeline_v1
+DG-0016-GEL1,DG-0016,11,150.0; 100.0; 75.0; 50.0; 37.0; 25.0; 20.0; 15.0; 10.0,4.58,True,images/gels/DG-0016-GEL1.png,291,50,stain_free,gel_pipeline_v1

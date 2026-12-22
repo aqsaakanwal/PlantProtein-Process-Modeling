@@ -1,0 +1,76 @@
+PLANT PROTEIN DATA QUALITY REPORT
+==================================================
+Summary rows: 1492
+Sample records: 36
+Ingredient records: 16
+Condition records: 838
+Integrated rows: 1492
+Unique samples: 36
+Unique ingredients: 16
+Assays: 9
+Unmatched sample records: 0
+Unmatched ingredient records: 0
+
+Missing values in integrated dataset:
+ingredient: 0
+sample: 0
+assay: 0
+metric: 0
+ph: 970
+condition: 1203
+n: 0
+mean: 0
+sd: 736
+median: 58
+min: 58
+max: 58
+unit: 0
+route: 0
+species: 0
+common_name: 0
+ncbi_taxon_id: 0
+form: 0
+status: 0
+nitrogen_factor: 0
+protein_pct: 0
+commodity_factor: 0
+moisture_pct: 1276
+ash_pct: 1276
+centrifuge_speed: 1432
+centrifuge_temperature: 1432
+centrifuge_time: 1432
+dilution_factor: 1492
+dispersion_protein_content: 1278
+heating_temperature: 1432
+heating_time: 1432
+hold_temp_c: 1492
+homogenizer_speed: 1278
+homogenizer_time: 1278
+initial_volume: 1376
+oil_content: 1394
+powder_concentration: 1492
+prespin_dilution_factor: 990
+protein_concentration: 1267
+protein_mass_g: 1492
+salt_concentration: 1492
+sample_mass: 1432
+settling_time: 1492
+target_ph: 1198
+target_precipitation_ph: 1492
+target_protein_pct: 1492
+total_mass_g: 1492
+water_bath_temperature: 1432
+water_bath_time: 1432
+water_mass_g: 1492
+water_temperature: 1492
+
+Assay record counts:
+SOL: 522
+DLS: 259
+FOAM: 144
+LECO: 137
+DSC: 132
+GEL: 102
+ES: 68
+MASH: 66
+EC: 62

@@ -1,0 +1,12 @@
+
+Protein_Source,Temperature_C,pH,Processing_Time_min,Protein_Concentration_pct,Solubility_pct
+Soy,40,5,15,5,42
+Soy,50,6,20,8,51
+Soy,60,7,30,10,63
+Soy,70,7,40,12,69
+Soy,80,8,50,15,65
+Pea,40,5,15,5,38
+Pea,50,6,20,8,47
+Pea,60,7,30,10,58
+Pea,70,7,40,12,66
+Pea,80,8,50,15,61
